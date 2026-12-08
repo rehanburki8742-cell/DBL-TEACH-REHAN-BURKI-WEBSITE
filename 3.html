@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | DBL Tech</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                DBL<span>TECH</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+
+            <a href="contact.html#contactForm" class="nav-button">
+                Get in Touch
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+
+            <div class="page-hero-content">
+
+                <span class="hero-tag">LET'S CONNECT</span>
+
+                <h1>
+                    Get in Touch <span>With Us</span>
+                </h1>
+
+                <p>
+                    Have a question or a project idea? Contact our team
+                    and let's discuss how we can help.
+                </p>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="section-padding">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="section-tag">CONTACT DBL TECH</span>
+
+                <h2>We'd Love to Hear From You</h2>
+
+                <p>
+                    Send us a message or use the contact information below.
+                </p>
+
+            </div>
+
+
+            <div class="contact-layout">
+
+                <!-- Contact Information -->
+                <div class="contact-details">
+
+                    <h3>Contact Information</h3>
+
+                    <p class="contact-intro">
+                        Reach out to us for questions about our services,
+                        project discussions or general enquiries.
+                    </p>
+
+
+                    <!-- Email -->
+                    <div class="contact-item">
+
+                        <div class="contact-icon">✉</div>
+
+                        <div>
+                            <h4>Email Address</h4>
+
+                            <a href="mailto:rehanburki8742@gmail.com">
+                                rehanburki8742@gmail.com
+                            </a>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Location -->
+                    <div class="contact-item">
+
+                        <div class="contact-icon">⌖</div>
+
+                        <div>
+                            <h4>Location</h4>
+                            <p>Islamabad, Pakistan</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Business Hours -->
+                    <div class="contact-item">
+
+                        <div class="contact-icon">◷</div>
+
+                        <div>
+                            <h4>Business Hours</h4>
+                            <p>Monday – Friday</p>
+                            <p>9:00 AM – 6:00 PM</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Contact Person -->
+                    <div class="contact-note">
+
+                        <h4>Contact Person</h4>
+                        <p>Rehan Burki</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+
+                    <h3>Send Us a Message</h3>
+
+                    <p>
+                        Fill in the form and we'll be happy to hear from you.
+                    </p>
+
+
+                    <form
+                        id="contactForm"
+                        name="contact"
+                        method="POST"
+                        action="/thank-you"
+                        data-netlify="true"
+                        netlify-honeypot="bot-field"
+                        class="contact-form"
+                    >
+
+                        <input
+                            type="hidden"
+                            name="form-name"
+                            value="contact"
+                        >
+
+                        <!-- Spam Protection -->
+                        <div hidden>
+                            <label>
+                                Don't fill this out:
+                                <input name="bot-field">
+                            </label>
+                        </div>
+
+
+                        <!-- Name -->
+                        <div class="form-group">
+
+                            <label for="name">Full Name</label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Enter your name"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- Email -->
+                        <div class="form-group">
+
+                            <label for="email">Email Address</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- Subject -->
+                        <div class="form-group">
+
+                            <label for="subject">Subject</label>
+
+                            <input
+                                type="text"
+                                id="subject"
+                                name="subject"
+                                placeholder="What is your enquiry about?"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- Message -->
+                        <div class="form-group">
+
+                            <label for="message">Your Message</label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                placeholder="Write your message here..."
+                                required
+                            ></textarea>
+
+                        </div>
+
+
+                        <!-- Submit -->
+                        <button type="submit" class="nav-button">
+                            Send Message
+                        </button>
+
+                        <p
+                            id="formMessage"
+                            class="form-message"
+                            aria-live="polite"
+                        ></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Call To Action -->
+    <section class="cta-section">
+
+        <div class="container cta-content">
+
+            <h2>Ready to Start Your Next Project?</h2>
+
+            <p>
+                Let's work together to create a practical digital solution.
+            </p>
+
+            <a
+                href="#contactForm"
+                class="nav-button"
+            >
+                Contact Us
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Standard DBL Tech Footer -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+
+                <a href="index.html" class="logo footer-logo">
+                    DBL<span>Tech.</span>
+                </a>
+
+                <p>
+                    Technology. Innovation. Solutions.
+                </p>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 DBL Tech. All rights reserved.
+                </p>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
